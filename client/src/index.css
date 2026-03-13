@@ -1,0 +1,65 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Manrope";
+}
+
+body{
+  background-color: rgba(245, 245, 245, 1);
+}
+
+h1{
+  font-size: 60px;
+  font-weight: 500;
+  font-family: "Russo One";
+  text-transform: uppercase;
+}
+h2{
+  font-size: 40px;
+  font-weight: 500;
+  font-family: "Russo One";
+  text-transform: uppercase;
+}
+h3{
+  font-size: 28px;
+  font-weight: 500;
+  font-family: "Russo One";
+}
+li{
+  list-style: none;
+}
+a{
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+}
+
+button{
+  cursor: pointer;
+  border: none;
+}
+
+img{
+  object-fit: cover;
+}
+
+.wraperPublic{
+  max-width: 1920px;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.content-none{
+  width: 100%;
+  height: 59.41vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+
+@media(max-width: 480px){
+  h3{
+    font-size: 24px;
+  }
+}
